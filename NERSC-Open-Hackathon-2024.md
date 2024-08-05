@@ -4,6 +4,7 @@ The Hackathon is described [here](https://www.openhackathons.org/s/siteevent/a0C
 
 ## Zoom Meeting Link (for all dates):
 https://us06web.zoom.us/j/81999469980?pwd=1nDlwyma78Pj7XMH6OE41JKvN6iTHM.1
+
 Meeting ID: 819 9946 9980 // Passcode: 924348
 
 ## System Access: 
