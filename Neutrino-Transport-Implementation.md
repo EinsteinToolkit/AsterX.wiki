@@ -2,7 +2,7 @@ We would like to implement a [guided moments scheme](https://arxiv.org/abs/2312.
 
 A number of sub-tasks have been identified:
 
-* Monte-Carlo neutrino transport, lead by Liwei
+* Monte-Carlo neutrino transport, lead by *Liwei*, Lucas
 * M1 neutrino transport, lead by Jay
-* implicit evolution scheme for neutrinos, lead by TBD
+* implicit evolution scheme for neutrinos, lead by *Lucas*, Liwei
 * particle system in CarpetX, lead by TBD
