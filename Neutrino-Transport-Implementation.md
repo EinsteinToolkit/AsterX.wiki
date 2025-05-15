@@ -7,4 +7,4 @@ A number of sub-tasks have been identified:
 * Monte-Carlo neutrino transport, lead by *Liwei*, Lucas
 * M1 neutrino transport, lead by *Jay*
 * implicit evolution scheme for neutrinos, lead by *Lucas*, Liwei
-* particle system in CarpetX, lead by TBD, Liwei
+* 2nd stage: (efficient) particle system in CarpetX, lead by TBD, Liwei
